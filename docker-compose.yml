@@ -1,0 +1,9 @@
+
+
+services:
+  app-suscripciones:
+    build: .
+    container_name: gestion-suscripciones
+    # Como es una app de consola, le decimos a Docker que mantenga la terminal abierta para ver el resultado
+    stdin_open: true 
+    tty: true
