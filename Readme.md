@@ -1,3 +1,11 @@
+
+# _Sistema de Gestión de Suscripciones y Facturación Premium_
+### _Moyano Oriana_
+
+Diagrama de Clases UML: Un esquema donde se visualice claramente cómo interactúan los patrones (especialmente cómo el Controller usa el Repository y cómo el Observer se desacopla del servicio principal).
+
+
+``` mermaid
 classDiagram
     %% Singleton
     class DatabaseConnection {
@@ -73,4 +81,5 @@ classDiagram
         +registerAndSubscribe(userId, username, email, plan, amount) void
     }
     SubscriptionController --> IUserRepository : Inyección
+    SubscriptionController --> PaymentService : Inyección
     SubscriptionController --> PaymentService : Inyección
